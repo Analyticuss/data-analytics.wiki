@@ -1,0 +1,7 @@
+Welcome to the Data-Analytics Wiki by ANALYTICUSS.COM,
+
+Becoming a data scientist requires utmost dedication skill-wise, time-wise and money-wise. Therefore, I want to create a platform that becomes the one stop information hub for both novice and expert data analysts. Through ANALYTICUSS.COM,you will follow my journey step by step as I cover various topics from Statistics to Data Visualization, Data Mining, Text Mining and Many More! Remember that learning is a journey and thus your insights are always welcome.
+
+Regards,
+Peter Aguinters,
+ANALYTICUSS.COM
